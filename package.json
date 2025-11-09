@@ -1,0 +1,20 @@
+{
+  "name": "test-build-mc",
+  "version": "1.0.0",
+  "description": "Simple calculator web application - Context Foundry test build",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest",
+    "test:e2e": "playwright test",
+    "dev": "http-server -p 8080 -o"
+  },
+  "keywords": ["calculator", "test", "context-foundry"],
+  "author": "Context Foundry",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "playwright": "^1.40.0",
+    "@playwright/test": "^1.40.0",
+    "http-server": "^14.1.1"
+  }
+}
